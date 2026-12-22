@@ -1,2 +1,3 @@
-# nodimacro.github.io
-Macro dashboard - including central banks, economic growth, global liquidity and financial conditions.
+# Nodi Macro
+
+Macro conditions at a glance: https://nodimacro.github.io/
